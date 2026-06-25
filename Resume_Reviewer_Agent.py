@@ -195,7 +195,7 @@ if __name__ == "__main__":
     try:
         output = run_resume_reviewer(resume_text, job_description)
         print("\n" + "=" * 60)
-        print("RESUME REVIEW RESULTS")
+        print("RESUME REVIEW RESULTS:")
         print("=" * 60)
         print(output)
         print("=" * 60)
