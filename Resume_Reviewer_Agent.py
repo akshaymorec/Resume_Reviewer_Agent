@@ -164,6 +164,7 @@ Output format:
 
 Keep responses professional, practical, and easy to parse."""
 
+logger.info("Agent initialized.")
 #agent creation
 resume_agent = create_agent(
     model=llm,
