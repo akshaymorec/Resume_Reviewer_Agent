@@ -30,7 +30,7 @@ llm = ChatOpenAI(
     temperature=0.2,
     verbose=True,
 )
-
+logger.info("Tool creation started...")
 #tools
 @tool
 def analyze_resume_gaps(resume_text: str, job_description: str) -> str:
@@ -132,6 +132,8 @@ def suggest_resume_improvements(gap_analysis: str, resume_text: str) -> str:
     return response.content
 #Tools registery 
 tools=[analyze_resume_gaps, suggest_resume_improvements]
+
+logger.info("System prompt initialized.")
 
 #system prompt 
 SYSTEM_PROMPT = """
